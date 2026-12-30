@@ -1,0 +1,6 @@
+{
+  "name": "PhotoCat",
+  "description": "A curated editorial cat photography gallery and light photo studio with real crop, filter, frame, save, and share tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
